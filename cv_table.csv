@@ -1,0 +1,10 @@
+model,strategy,macro_f1,macro_f1_sd,balanced_acc,accuracy
+Logistic regression,No correction,0.4851,0.0043,0.4523,0.7501
+Logistic regression,Class weighting,0.4560,0.0069,0.5525,0.6323
+Logistic regression,Hybrid resampling,0.4782,0.0040,0.5478,0.6831
+SVM (RBF),No correction,0.5596,0.0043,0.5125,0.7813
+SVM (RBF),Class weighting,0.5670,0.0127,0.5419,0.7566
+SVM (RBF),Hybrid resampling,0.5628,0.0112,0.5660,0.7351
+Random forest,No correction,0.4039,0.0229,0.3537,0.7446
+Random forest,Class weighting,0.5435,0.0191,0.5573,0.7208
+Random forest,Hybrid resampling,0.5291,0.0192,0.5563,0.7329
