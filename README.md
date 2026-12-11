@@ -1,4 +1,4 @@
-# cv-XXX-skin-lesion: skin-lesion classification under class imbalance
+# cv-XXX-skin-lesion: skin-lesion classification under class imbalance com 404
 
 **Author:** [Your name] &middot; **Project code:** CV-XXX &middot; **Study:** [Your study programme]
 
